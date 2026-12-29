@@ -16,7 +16,7 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-const description = skills.join(", ");
+const description = skills.flatMap(({ items }) => items).join(", ");
 
 export const metadata: Metadata = {
   title: "Bernd Ullmann | Full Stack Webentwickler",

@@ -90,7 +90,7 @@ export function ContactForm() {
   }
 
   return (
-    <Card className="max-w-md mx-auto">
+    <Card className="contact-card max-w-md mx-auto">
       <CardHeader>
         <CardTitle className="text-3xl font-bold mb-8 text-center">
           Kontakt aufnehmen

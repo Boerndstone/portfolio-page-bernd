@@ -108,15 +108,14 @@ export function Navbar() {
   }, []);
 
   return (
-    <nav className="sticky top-0 z-50 bg-background shadow-sm">
+    <nav className="portfolio-nav sticky top-0 z-50 bg-background shadow-sm">
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link href="/" className="text-xl font-bold">
-              <h1 className="text-xl text-white bg-blue rounded-full p-2">
-                BU
-              </h1>
+            <Link href="/" className="portfolio-logo" aria-label="Bernd Ullmann – Startseite">
+              <span className="portfolio-logo-mark">BU</span>
+              <span className="portfolio-logo-name">Bernd Ullmann</span>
             </Link>
           </div>
 
@@ -136,14 +135,14 @@ export function Navbar() {
                       className={cn(
                         "relative py-2 transition-colors",
                         isActive
-                          ? "text-blue font-medium"
-                          : "text-foreground hover:text-blue"
+                          ? "text-primary font-medium"
+                          : "text-foreground hover:text-primary"
                       )}
                       aria-current={isActive ? "page" : undefined}
                     >
                       {link.label}
                       {isActive && (
-                        <span className="absolute bottom-0 left-0 w-full h-0.5 bg-blue" />
+                        <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary" />
                       )}
                     </Link>
                   </li>

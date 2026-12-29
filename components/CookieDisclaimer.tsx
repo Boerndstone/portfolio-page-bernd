@@ -21,7 +21,7 @@ const CookieDisclaimer = () => {
   }
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 bg-gray-800 text-white p-4 z-50">
+    <div className="cookie-notice fixed bottom-0 left-0 right-0 bg-gray-800 text-white p-4 z-50">
       <div className="container mx-auto flex justify-between items-center">
         <p className="text-sm">
           Wir verwenden Cookies, um Ihre Erfahrung auf unserer Website zu
