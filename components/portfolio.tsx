@@ -1,6 +1,7 @@
 "use client";
 import { Navbar } from "@/components/navbar";
 import Image from "next/image";
+import bernd from '@/assets/images/bernd.jpg';
 import { Button } from "@/components/ui/button";
 import {
   Carousel,
@@ -130,6 +131,7 @@ const projects = [
 ];
 
 export function PortfolioComponent() {
+  console.log(bernd);
   return (
     <main className="portfolio-page min-h-screen">
       <Navbar />
@@ -151,7 +153,14 @@ export function PortfolioComponent() {
           </div>
           <div className="hero-portrait">
             <div className="portrait-frame">
-              <Image src="/images/bernd.jpg" alt="Bernd Ullmann" width={460} height={540} className="portrait-image" priority />
+              <Image 
+                src={bernd} 
+                fill
+                sizes="(min-width: 1024px) 460px, (min-width: 768px) 540px, 100vw"
+                className="portrait-image"
+                alt="Bernd Ullmann" 
+                priority 
+              />
             </div>
             <div className="portrait-note"><Code aria-hidden="true" /><span>Frontend mit Gefühl.<br /><strong>Backend mit Struktur.</strong></span></div>
           </div>
